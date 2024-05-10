@@ -1,0 +1,2 @@
+
+Welcome to the MobileAppsDevProject wiki! For my Mobile Apps project I have made a news app, I used the newsAPI for my project. On the first page i've made a top headlines page from that page you can navigate to the sports, science and sign in page using the menu button on the top left corner. The menu button would stop responding if you were to go from the main page and back but that problem stops once you refresh the page, I could not figure out how to fix that problem.
